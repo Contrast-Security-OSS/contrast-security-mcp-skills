@@ -1,0 +1,32 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Agent session state (if the plugin dir is ever opened as a workspace)
+.claude/
+.codex/
+.gemini/
+.agents/
+
+# Runtime artifacts — skills emit these into scanned workspaces; if they
+# ever land in the plugin repo by accident, don't commit them
+.contrast/
+
+# Defensive: build / dependency artifacts (not used today)
+node_modules/
+target/
+dist/
+build/
+*.log

@@ -1,0 +1,5 @@
+{
+  "name": "contrast-skills",
+  "version": "0.1.0",
+  "description": "Portable Agent Skills for Contrast Security: zero-config setup, vulnerability inspection, and platform-verified in-editor remediation. Runs on any spec-compliant runtime; Claude Code plugin wrapper provided for convenience."
+}
