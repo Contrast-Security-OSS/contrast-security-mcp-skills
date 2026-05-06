@@ -52,7 +52,7 @@ Verify mcp-contrast is installed by invoking any tool — e.g., ask your runtime
 ## Install
 
 ```bash
-git clone https://github.com/Contrast-Security-OSS/contrast-skills
+git clone https://github.com/Contrast-Security-OSS/contrast-security-mcp-skills
 ```
 
 That's it — no build step, no package manager. The skills are markdown files read directly by the agent runtime.
