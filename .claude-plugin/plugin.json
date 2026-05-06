@@ -1,18 +1,18 @@
 {
   "$schema": "https://claude.ai/schemas/plugin.json",
   "name": "contrast-skills",
-  "displayName": "Contrast Skills",
+  "displayName": "Contrast Security MCP Skills",
   "version": "0.1.0",
-  "description": "Portable Agent Skills for Contrast Security: zero-config setup, vulnerability inspection, and platform-verified in-editor remediation. Runs on any spec-compliant runtime; Claude Code plugin wrapper provided for convenience.",
+  "description": "Skills for Contrast Security's MCP Server: zero-config setup, vulnerability inspection, and platform-verified in-editor remediation. Runs on any spec-compliant runtime; Claude Code plugin wrapper provided for convenience.",
   "author": {
-    "name": "Contrast Security, Inc.",
+    "name": "Contrast Security Inc.",
     "url": "https://github.com/Contrast-Security-OSS"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Contrast-Security-OSS/contrast-skills"
+    "url": "https://github.com/Contrast-Security-OSS/contrast-security-mcp-skills"
   },
-  "homepage": "https://github.com/Contrast-Security-OSS/contrast-skills",
+  "homepage": "https://github.com/Contrast-Security-OSS/contrast-security-mcp-skills",
   "license": "Apache-2.0",
   "keywords": [
     "security",
@@ -23,7 +23,11 @@
     "mcp",
     "claude-code",
     "sast",
-    "iast"
+    "iast",
+    "adr",
+    "detection",
+    "response",
+    "runtime"
   ],
   "skills": [
     "./skills/contrast-setup/SKILL.md",
