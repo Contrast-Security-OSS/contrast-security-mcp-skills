@@ -53,7 +53,7 @@ Verify mcp-contrast is installed by invoking any tool — e.g., ask your runtime
 
 ```bash
 # Drop-in (no marketplace install required):
-claude --plugin-dir /path/to/contrast-skills
+claude --plugin-dir /path/to/contrast-security-mcp-skills
 ```
 
 Then, inside a Contrast-instrumented repository, describe your goal — the skills activate from their descriptions:
