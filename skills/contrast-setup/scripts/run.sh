@@ -13,6 +13,14 @@ CONFIG_FILE="$OUTPUT_DIR/config.json"
 
 mkdir -p "$OUTPUT_DIR"
 
+RECON_TMP=""
+CONFIG_TMP=""
+cleanup() {
+  [[ -n "${RECON_TMP}" ]] && rm -f "${RECON_TMP}"
+  [[ -n "${CONFIG_TMP}" ]] && rm -f "${CONFIG_TMP}"
+}
+trap cleanup EXIT
+
 RECON_TMP="$(mktemp "$OUTPUT_DIR/recon.json.XXXXXX")"
 CONFIG_TMP="$(mktemp "$OUTPUT_DIR/config.json.XXXXXX")"
 
