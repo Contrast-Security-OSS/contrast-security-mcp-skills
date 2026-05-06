@@ -49,11 +49,18 @@ Install guides (pick your runtime):
 
 Verify mcp-contrast is installed by invoking any tool — e.g., ask your runtime to "search Contrast applications." If tools are exposed and the call succeeds, you're ready.
 
+## Install
+
+```bash
+git clone https://github.com/Contrast-Security-OSS/contrast-security-mcp-skills
+```
+
+That's it — no build step, no package manager. The skills are markdown files read directly by the agent runtime.
+
 ## Quick start (Claude Code)
 
 ```bash
-# Drop-in (no marketplace install required):
-claude --plugin-dir /path/to/contrast-security-mcp-skills
+claude --plugin-dir /path/to/contrast-security-mcp-skills   # replace with your clone path
 ```
 
 Then, inside a Contrast-instrumented repository, describe your goal — the skills activate from their descriptions:
